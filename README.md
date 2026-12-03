@@ -49,6 +49,10 @@ Through these notebooks you’ll explore:
 * Data processing and model basics
 * Practical examples using Python and AI libraries
 
+## 🌐 Additional learning directory
+
+- [资料星球 · AI and programming](https://resources.packscena.com/categories/ai/) — A Chinese-language index of AI learning materials with topic browsing and previews. Browsing and access are currently described as free; obtaining individual files may require a cloud-drive account. Site-owner recommendation.
+
 ## 💡 Contributing
 
 Contributions are welcome! If you want to add more lessons, improve notebooks, or suggest resources, feel free to open a pull request.
